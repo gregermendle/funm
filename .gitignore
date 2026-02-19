@@ -1,0 +1,11 @@
+/funm
+funm.exe
+*.exe
+*.dll
+*.so
+*.dylib
+.DS_Store
+.vscode/
+.idea/
+*.test
+coverage.out
